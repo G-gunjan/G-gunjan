@@ -137,7 +137,12 @@ approval history.
 </p>
 
 ---
+## 👀 Profile Visitors
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=G-gunjan&label=Profile%20Views&color=00C9A7&style=for-the-badge" />
+</p>
+----
 <p align="center">
   ⭐ If you find my work interesting, consider giving my repositories a star!
 </p>
