@@ -72,11 +72,8 @@ AI & Machine Learning Student • Java Developer • DSA Enthusiast
 ## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats-g-gunjan.vercel.app/api?username=G-gunjan&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats-g-gunjan.vercel.app/api/top-langs/?username=G-gunjan&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://gitshine.com/api?username=G-gunjan&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://gitshine.com/api/top-langs/?username=G-gunjan&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 ---
@@ -91,12 +88,10 @@ AI & Machine Learning Student • Java Developer • DSA Enthusiast
 
 ---
 
-# 📈 Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=G-gunjan&theme=tokyo-night&hide_border=true"/>
-
+  <img src="https://ghchart.rshah.org/409BA5/G-gunjan" alt="Gunjan's GitHub Contribution Graph" width="100%" />
 </p>
 
 ---
