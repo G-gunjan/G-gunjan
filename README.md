@@ -88,38 +88,26 @@
 
 ## 🚀 Featured Projects
 
-### 🎤 AI-Assisted Voice Interview Platform
+### Resume Screening System
+• Developed a Streamlit-based resume screening application where recruiters can input a job description and upload
+multiple resumes
+• Implemented BERT-based similarity, skill extraction, and GitHub scoring to rank candidates and display the top 5 most
+relevant matches.
 
-An AI-powered interview platform designed to simulate interview experiences and evaluate candidate performance.
+### Credit Card Fraud Analysis Dashboard | Power BI
+• Built an interactive fraud analytics dashboard analyzing transaction risk patterns across Indian states and banks,
+identifying ~28.6% fraud rate and key financial exposure drivers.
+• Performed root cause analysis using decomposition tree, fraud growth tracking (+7.12%), and financial impact
+KPIs(~11.56K avg fraud amount), uncovering high-risk segments in Card-Not-Present, E-commerce, and Visa/Rupay
+categories.
 
-**Key Features:**
-- AI-powered voice interviewer.
-- Face and phone detection.
-- Resume parsing and analysis.
-- Communication analysis.
-- Technical interview evaluation and scoring.
-
-### 👁️ Diabetic Retinopathy Detection
-
-A deep learning-based medical image classification project focused on detecting diabetic retinopathy from retinal images.
-
-**Technologies:**
-- Python
-- TensorFlow
-- EfficientNetB3
-- Deep Learning
-- Medical Image Classification
-
-### 📊 Portfolio Optimization System
-
-A machine learning-based financial analysis project focused on portfolio evaluation and optimization.
-
-**Key Features:**
-- Portfolio optimization.
-- Monte Carlo simulation.
-- Sharpe ratio optimization.
-- Stock market analysis.
-- Machine learning-based prediction.
+### College Approve AI Agent | Python, Streamlit, SQLite, SQLAlchemy, OpenAI
+• Developed an AI-assisted digital approval system for submitting and tracking internship, project, leave, certificate, and
+other college approval requests, implemented AI-assisted formal letter drafting, approval-process guidance, request-status
+assistance, and Faculty/HOD approver recommendations using rule-based logic with optional OpenAI integration.
+• Built role-based Student, Faculty, and HOD workflows with request assignment, approval/rejection, document upload, and
+approval history.
+• Implemented SHA-256-based digital signature generation and verification to validate the authenticity of approved requests.
 
 ---
 
