@@ -54,68 +54,54 @@ Code. Learn. Build. Repeat.
 
 # 👋 Hello, I'm Gunjan
 
-<p align="center">
-AI & Machine Learning Student • Java Developer • DSA Enthusiast
-</p>
+\<p align="center">
+&#x20; AI & Machine Learning Student • Java Developer • DSA Enthusiast
+\</p>
 
 ---
 
 # 🚀 Tech Stack
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,javascript,react,tensorflow,mysql,git,github,vscode,idea,html,css"/>
-
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,react,tensorflow,mysql,git,github,vscode,idea,html,css](https://skillicons.dev/icons?i=java,python,javascript,react,tensorflow,mysql,git,github,vscode,idea,html,css)"/>
+\</p>
 
 ---
+
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://gitshine.com/api?username=G-gunjan&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://gitshine.com/api/top-langs/?username=G-gunjan&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
+\<p align="center">   \<img src="[https://gitshine.com/api?username=G-gunjan&show_icons=true&theme=tokyonight&hide_border=true](https://gitshine.com/api?username=G-gunjan\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />   \<img src="[https://gitshine.com/api/top-langs/?username=G-gunjan&layout=compact&theme=tokyonight&hide_border=true](https://gitshine.com/api/top-langs/?username=G-gunjan\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" /> \</p>
 
 ---
 
 # 🔥 GitHub Streak
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=G-gunjan&theme=tokyonight&hide_border=true"/>
-
-</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=G-gunjan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=G-gunjan\&theme=tokyonight\&hide_border=true)"/> \</p>
 
 ---
 
-## 📈 Contribution Graph
+# 🐍 Contribution Snake
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/409BA5/G-gunjan" alt="Gunjan's GitHub Contribution Graph" width="100%" />
-</p>
+\<p align="center">   \<img     src="[https://raw.githubusercontent.com/G-gunjan/G-gunjan/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/G-gunjan/G-gunjan/output/github-contribution-grid-snake-dark.svg)"     alt="GitHub Contribution Snake Animation"     width="100%"   /> \</p>
 
 ---
 
 # 🏆 LeetCode
 
-<p align="center">
-
-<img src="https://leetcard.jacoblin.cool/gunjan3218?theme=dark&font=Karma&ext=heatmap"/>
-
-</p>
+\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/gunjan3218?theme=dark&font=Karma&ext=heatmap](https://leetcard.jacoblin.cool/gunjan3218?theme=dark\&font=Karma\&ext=heatmap)"/> \</p>
 
 ---
 
 # 💻 Development Environment
 
-| Category | Technologies |
-|----------|--------------|
-| Languages | Java, Python, SQL, JavaScript |
-| Frameworks | React, TensorFlow |
-| Database | MySQL |
-| IDE | VS Code, IntelliJ IDEA |
-| Version Control | Git, GitHub |
-| Operating System | Windows 11 |
+| Category         | Technologies                  |
+| ---------------- | ----------------------------- |
+| Languages        | Java, Python, SQL, JavaScript |
+| Frameworks       | React, TensorFlow             |
+| Database         | MySQL                         |
+| IDE              | VS Code, IntelliJ IDEA        |
+| Version Control  | Git, GitHub                   |
+| Operating System | Windows 11                    |
 
 ---
 
@@ -123,43 +109,27 @@ AI & Machine Learning Student • Java Developer • DSA Enthusiast
 
 ## 🎤 AI-Assisted Voice Interview Platform
 
-✔ AI Voice Interviewer
-
-✔ Face Detection
-
-✔ Phone Detection
-
-✔ Resume Parsing
-
-✔ Communication Analysis
-
-✔ Technical Scoring
-
----
+- AI Voice Interviewer
+- Face Detection
+- Phone Detection
+- Resume Parsing
+- Communication Analysis
+- Technical Scoring
 
 ## 👁️ Diabetic Retinopathy Detection
 
-✔ TensorFlow
-
-✔ EfficientNetB3
-
-✔ Deep Learning
-
-✔ Medical Image Classification
-
----
+- TensorFlow
+- EfficientNetB3
+- Deep Learning
+- Medical Image Classification
 
 ## 📊 Portfolio Optimization System
 
-✔ Python
-
-✔ Machine Learning
-
-✔ Monte Carlo Simulation
-
-✔ Sharpe Ratio Optimization
-
-✔ Stock Prediction
+- Python
+- Machine Learning
+- Monte Carlo Simulation
+- Sharpe Ratio Optimization
+- Stock Prediction
 
 ---
 
@@ -175,26 +145,19 @@ AI & Machine Learning Student • Java Developer • DSA Enthusiast
 
 # 🌐 Connect With Me
 
-<p align="center">
+\<p align="center">   \<a href="[https://github.com/G-gunjan](https://github.com/G-gunjan)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>
 
-<a href="https://github.com/G-gunjan">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+&#x20; \<a href="[https://leetcode.com/u/gunjan3218/](https://leetcode.com/u/gunjan3218/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
+&#x20; \</a>
 
-<a href="https://leetcode.com/u/gunjan3218/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/gunjan-pandya-8bb9b42a0/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
+&#x20; \<a href="[https://www.linkedin.com/in/gunjan-pandya-8bb9b42a0/](https://www.linkedin.com/in/gunjan-pandya-8bb9b42a0/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center">
-
-⭐ If you like my work, consider giving my repositories a star!
-
-</p>
+\<p align="center">
+&#x20; ⭐ If you like my work, consider giving my repositories a star!
+\</p>
