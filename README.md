@@ -91,12 +91,14 @@
 ### Resume Screening System
 • Developed a Streamlit-based resume screening application where recruiters can input a job description and upload
 multiple resumes
+
 • Implemented BERT-based similarity, skill extraction, and GitHub scoring to rank candidates and display the top 5 most
 relevant matches.
 
 ### Credit Card Fraud Analysis Dashboard | Power BI
 • Built an interactive fraud analytics dashboard analyzing transaction risk patterns across Indian states and banks,
 identifying ~28.6% fraud rate and key financial exposure drivers.
+
 • Performed root cause analysis using decomposition tree, fraud growth tracking (+7.12%), and financial impact
 KPIs(~11.56K avg fraud amount), uncovering high-risk segments in Card-Not-Present, E-commerce, and Visa/Rupay
 categories.
@@ -105,8 +107,10 @@ categories.
 • Developed an AI-assisted digital approval system for submitting and tracking internship, project, leave, certificate, and
 other college approval requests, implemented AI-assisted formal letter drafting, approval-process guidance, request-status
 assistance, and Faculty/HOD approver recommendations using rule-based logic with optional OpenAI integration.
+
 • Built role-based Student, Faculty, and HOD workflows with request assignment, approval/rejection, document upload, and
 approval history.
+
 • Implemented SHA-256-based digital signature generation and verification to validate the authenticity of approved requests.
 
 ---
@@ -142,7 +146,6 @@ approval history.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=G-gunjan&label=Profile%20Views&color=00C9A7&style=for-the-badge" />
 </p>
-----
 <p align="center">
   ⭐ If you find my work interesting, consider giving my repositories a star!
 </p>
