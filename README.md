@@ -113,6 +113,14 @@ approval history.
 
 • Implemented SHA-256-based digital signature generation and verification to validate the authenticity of approved requests.
 
+
+### StudyMate
+It is a simple AI-based learning assistant that helps students understand their textbooks without having to search through hundreds of pages manually.
+
+Users can upload their textbooks in PDF or TXT format and ask questions based on the uploaded content. The application searches for relevant information and uses an AI language model to generate clear and understandable answers.
+
+It also supports multiple languages, making it easier for students to learn in the language they are comfortable with.
+
 ---
 
 ## 📚 Currently Learning
